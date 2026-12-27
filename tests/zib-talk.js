@@ -3,14 +3,19 @@
 
      index.html?zibtest=I need a TV under 200|add the small one|how much is shipping
 
+   The questions go through the typed side of Zib, as when a visitor chooses "Type". Add &zibmode=voice to have the
+   voice side answer the typed questions instead (his answers are then also spoken).
    The questions are kept for this browser tab, so the talk goes on when Zib opens another page.
    When the last answer is in, the page title starts with "ZIBTEST DONE". Use a new tab for a new talk. */
 (() => {
+  if (window.__zibtest) return; /* Zib can change the page without a reload: one copy of this is enough */
+  window.__zibtest = true;
   const KEY = "zibtest";
-  const asked = new URLSearchParams(location.search).get("zibtest");
+  const address = new URLSearchParams(location.search),
+    asked = address.get("zibtest");
   let state = null;
   try {
-    if (asked) sessionStorage.setItem(KEY, JSON.stringify({ lines: asked.split("|").map((s) => s.trim()).filter(Boolean), next: 0, started: false }));
+    if (asked) sessionStorage.setItem(KEY, JSON.stringify({ lines: asked.split("|").map((s) => s.trim()).filter(Boolean), next: 0, started: false, voice: address.get("zibmode") === "voice" }));
     state = JSON.parse(sessionStorage.getItem(KEY) || "null");
   } catch {}
   if (!state || state.done) return;
@@ -39,7 +44,13 @@
     if (!state.started) {
       state.started = true;
       keep();
-      window.Pip.talk();
+      if (state.voice) window.Pip.talk();
+      else {
+        root().getElementById("hey").click();
+        for (let i = 0; i < 20 && !root().querySelector("#chips button"); i++) await sleep(300);
+        const type = [...root().querySelectorAll("#chips button")].find((b) => /type/i.test(b.textContent));
+        if (type) type.click();
+      }
       await answered("", 3000, 5000, 30000);
     } else await answered(words(), 8000, 7000, 40000); /* the page changed in the middle of the talk: let him finish */
     while (state.next < state.lines.length) {
