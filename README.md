@@ -17,6 +17,7 @@ Plain HTML, CSS and a little JavaScript. No framework and no server. The cart is
 | `cart.html` | The cart, the order summary and the checkout form |
 | `help.html` | Shipping, store pickup, returns, prices and payment, contact |
 | `assets/` | The stylesheet, the script, the product pictures and the search list |
+| `tests/zib-talk.js` | For testing: types a list of questions to Zib when the address asks for it (`?zibtest=first question\|second question`). It does nothing otherwise. |
 
 After changing anything in `data/` or `build.mjs`, run `node build.mjs` and commit the pages it makes.
 
