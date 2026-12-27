@@ -331,7 +331,7 @@ const helpPage = `<section class="lead">
     <ul>
       <li>Pickup is free and has no minimum order.</li>
       <li>Your order is ready within 2 hours. We email you when it is. Orders placed after 8 PM are ready at 9 AM the next day.</li>
-      <li>Pick up at ${SHOP.street}, ${SHOP.city}. The store is open ${SHOP.hours.toLowerCase()}.</li>
+      <li>Pick up at ${SHOP.street}, ${SHOP.city}. The store is open every day from 7 AM to 10 PM.</li>
       <li>We hold orders for 4 days. Bring the order email and a photo ID.</li>
       <li>Bikes picked up at the store are assembled for free.</li>
     </ul>

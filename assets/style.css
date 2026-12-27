@@ -36,7 +36,7 @@ p { margin: 0 0 1em; max-width: 66ch; }
 .cartlink .count { display: inline-block; min-width: 1.6em; padding: 1px 7px; margin-left: 4px; border-radius: 999px; background: var(--label); color: var(--ink); font: 700 0.95rem Archivo, sans-serif; text-align: center; }
 
 /* the aisle signs */
-.aisles { display: flex; gap: 6px; overflow-x: auto; padding: 0 clamp(16px, 4vw, 48px); background: var(--floor); border-bottom: 1px solid var(--line); }
+.aisles { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: thin; padding: 0 clamp(16px, 4vw, 48px); background: var(--floor); border-bottom: 1px solid var(--line); }
 .aisles a { flex: none; display: flex; align-items: center; gap: 8px; padding: 10px 12px 10px 0; margin-right: 10px; text-decoration: none; font-weight: 700; white-space: nowrap; border-bottom: 4px solid transparent; }
 .aisles a:hover, .aisles a[aria-current] { border-bottom-color: var(--sign); }
 .num { display: inline-grid; place-items: center; width: 1.7em; height: 1.7em; background: var(--sign); color: #fff; font-weight: 800; border-radius: 3px; }
