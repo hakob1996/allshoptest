@@ -123,7 +123,7 @@ ${body}
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <script src="${up}assets/shop.js" defer></script>
 <script src="https://heyzib.com/zib.js" data-site="z-dc413d4a1c730e1d" async></script>
-<script src="${up}tests/zib-talk.js" defer></script>
+<script src="${up}tests/zib-talk.js?v=2" defer></script>
 </body>
 </html>
 `;
