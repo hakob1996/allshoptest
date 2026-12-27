@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aisle 1: Grocery | Pennywell</title>
+<meta name="description" content="Pantry staples, coffee, snacks and drinks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body data-root="../">
+<p class="testnote">A made-up shop for testing. Nothing here is for sale, no order is real and no payment is taken.</p>
+<header class="top">
+  <a class="logo" href="../index.html"><span class="penny" aria-hidden="true"></span>Pennywell</a>
+  <form class="search" action="../search.html" role="search">
+    <label class="visually-hidden" for="q">Search the shop</label>
+    <input id="q" name="q" type="search" placeholder="Search 96 products" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <nav class="links" aria-label="Shop">
+    <a href="../deals.html">Deals</a>
+    <a href="../help.html">Shipping and returns</a>
+    <a class="cartlink" href="../cart.html">Cart <span class="count" id="cart-count" aria-live="polite">0</span></a>
+  </nav>
+</header>
+<nav class="aisles" aria-label="Aisles">
+  <a href="../aisle/grocery.html" aria-current="page"><span class="num">1</span>Grocery</a>
+  <a href="../aisle/electronics.html"><span class="num">2</span>Electronics</a>
+  <a href="../aisle/home.html"><span class="num">3</span>Home &amp; Kitchen</a>
+  <a href="../aisle/clothing.html"><span class="num">4</span>Clothing &amp; Shoes</a>
+  <a href="../aisle/toys.html"><span class="num">5</span>Toys &amp; Games</a>
+  <a href="../aisle/sports.html"><span class="num">6</span>Sports &amp; Outdoors</a>
+  <a href="../aisle/beauty.html"><span class="num">7</span>Health &amp; Beauty</a>
+  <a href="../aisle/pets.html"><span class="num">8</span>Pets</a>
+</nav>
+<main>
+<nav class="crumbs" aria-label="You are here"><a href="../index.html">Home</a> / Aisle 1</nav>
+<section class="lead">
+  <h1><span class="num big">1</span>Grocery</h1>
+  <p>Pantry staples, coffee, snacks and drinks. 12 products.</p>
+</section>
+<div class="sorter">
+  <div class="kinds" role="group" aria-label="Show">
+    <button type="button" data-group="all" aria-pressed="true">Everything</button>
+    <button type="button" data-group="Coffee &amp; breakfast" aria-pressed="false">Coffee &amp; breakfast</button>
+    <button type="button" data-group="Pantry" aria-pressed="false">Pantry</button>
+    <button type="button" data-group="Snacks &amp; drinks" aria-pressed="false">Snacks &amp; drinks</button>
+  </div>
+  <label class="check"><input type="checkbox" id="instock"> In stock only</label>
+  <label>Sort by
+    <select id="sort">
+      <option value="shelf">Shelf order</option>
+      <option value="price-up">Price, low to high</option>
+      <option value="price-down">Price, high to low</option>
+      <option value="rating-down">Best rated</option>
+    </select>
+  </label>
+</div>
+<ul class="shelf" id="shelf">
+<li class="item" data-sku="G-1001" data-group="Coffee &amp; breakfast" data-price="8.98" data-rating="4.6" data-sale="0" data-stock="40">
+  <a class="pic" href="../p/whole-bean-coffee-medium-roast-g-1001.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1001.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/whole-bean-coffee-medium-roast-g-1001.html">Whole bean coffee, medium roast</a></h3>
+  <p class="size">12 oz bag</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.6 <span class="count">(812 ratings)</span></p>
+  <div class="label"><span class="price">$8.98</span><span class="per">74.8¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1001" data-name="Whole bean coffee, medium roast" data-price="8.98" data-href="p/whole-bean-coffee-medium-roast-g-1001.html" data-taxed="0" data-stock="40">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1002" data-group="Coffee &amp; breakfast" data-price="4.48" data-rating="4.8" data-sale="0" data-stock="64">
+  <a class="pic" href="../p/old-fashioned-rolled-oats-g-1002.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1002.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/old-fashioned-rolled-oats-g-1002.html">Old-fashioned rolled oats</a></h3>
+  <p class="size">42 oz canister</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.8 <span class="count">(1,290 ratings)</span></p>
+  <div class="label"><span class="price">$4.48</span><span class="per">10.7¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1002" data-name="Old-fashioned rolled oats" data-price="4.48" data-href="p/old-fashioned-rolled-oats-g-1002.html" data-taxed="0" data-stock="64">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1003" data-group="Pantry" data-price="9.97" data-rating="4.7" data-sale="1" data-stock="22">
+  <a class="pic" href="../p/extra-virgin-olive-oil-g-1003.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1003.svg" alt="" width="200" height="160" loading="lazy"></a>
+  <p class="flag">Save $2</p>
+  <p class="brand">Sole &amp; Olive</p>
+  <h3><a href="../p/extra-virgin-olive-oil-g-1003.html">Extra virgin olive oil</a></h3>
+  <p class="size">25.4 fl oz bottle</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.7 <span class="count">(455 ratings)</span></p>
+  <div class="label"><span class="price">$9.97</span><span class="was">was $11.97</span><span class="per">39.3¢ per fl oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1003" data-name="Extra virgin olive oil" data-price="9.97" data-href="p/extra-virgin-olive-oil-g-1003.html" data-taxed="0" data-stock="22">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1004" data-group="Pantry" data-price="4.28" data-rating="4.7" data-sale="0" data-stock="51">
+  <a class="pic" href="../p/long-grain-white-rice-g-1004.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1004.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/long-grain-white-rice-g-1004.html">Long grain white rice</a></h3>
+  <p class="size">5 lb bag</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.7 <span class="count">(630 ratings)</span></p>
+  <div class="label"><span class="price">$4.28</span><span class="per">85.6¢ per lb</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1004" data-name="Long grain white rice" data-price="4.28" data-href="p/long-grain-white-rice-g-1004.html" data-taxed="0" data-stock="51">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1005" data-group="Pantry" data-price="2.64" data-rating="4.5" data-sale="0" data-stock="73">
+  <a class="pic" href="../p/creamy-peanut-butter-g-1005.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1005.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/creamy-peanut-butter-g-1005.html">Creamy peanut butter</a></h3>
+  <p class="size">16 oz jar</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.5 <span class="count">(942 ratings)</span></p>
+  <div class="label"><span class="price">$2.64</span><span class="per">16.5¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1005" data-name="Creamy peanut butter" data-price="2.64" data-href="p/creamy-peanut-butter-g-1005.html" data-taxed="0" data-stock="73">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1006" data-group="Pantry" data-price="5.47" data-rating="4.8" data-sale="0" data-stock="18">
+  <a class="pic" href="../p/wildflower-honey-g-1006.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1006.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Meadow Jar</p>
+  <h3><a href="../p/wildflower-honey-g-1006.html">Wildflower honey</a></h3>
+  <p class="size">12 oz jar</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.8 <span class="count">(301 ratings)</span></p>
+  <div class="label"><span class="price">$5.47</span><span class="per">45.6¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1006" data-name="Wildflower honey" data-price="5.47" data-href="p/wildflower-honey-g-1006.html" data-taxed="0" data-stock="18">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1007" data-group="Pantry" data-price="1.18" data-rating="4.6" data-sale="0" data-stock="120">
+  <a class="pic" href="../p/spaghetti-g-1007.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1007.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/spaghetti-g-1007.html">Spaghetti</a></h3>
+  <p class="size">16 oz box</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.6 <span class="count">(510 ratings)</span></p>
+  <div class="label"><span class="price">$1.18</span><span class="per">7.4¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1007" data-name="Spaghetti" data-price="1.18" data-href="p/spaghetti-g-1007.html" data-taxed="0" data-stock="120">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1008" data-group="Pantry" data-price="2.98" data-rating="4.4" data-sale="1" data-stock="37">
+  <a class="pic" href="../p/marinara-sauce-g-1008.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1008.svg" alt="" width="200" height="160" loading="lazy"></a>
+  <p class="flag">Save $0.50</p>
+  <p class="brand">Nonna Tavola</p>
+  <h3><a href="../p/marinara-sauce-g-1008.html">Marinara sauce</a></h3>
+  <p class="size">24 oz jar</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.4 <span class="count">(276 ratings)</span></p>
+  <div class="label"><span class="price">$2.98</span><span class="was">was $3.48</span><span class="per">12.4¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1008" data-name="Marinara sauce" data-price="2.98" data-href="p/marinara-sauce-g-1008.html" data-taxed="0" data-stock="37">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1009" data-group="Snacks &amp; drinks" data-price="4.98" data-rating="4.3" data-sale="0" data-stock="58">
+  <a class="pic" href="../p/sparkling-water-lime-g-1009.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1009.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Fizzwell</p>
+  <h3><a href="../p/sparkling-water-lime-g-1009.html">Sparkling water, lime</a></h3>
+  <p class="size">12 cans, 12 fl oz each</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.3 <span class="count">(688 ratings)</span></p>
+  <div class="label"><span class="price">$4.98</span><span class="per">3.5¢ per fl oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1009" data-name="Sparkling water, lime" data-price="4.98" data-href="p/sparkling-water-lime-g-1009.html" data-taxed="0" data-stock="58">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1010" data-group="Snacks &amp; drinks" data-price="2.48" data-rating="4.7" data-sale="0" data-stock="4">
+  <a class="pic" href="../p/dark-chocolate-bar-72-cocoa-g-1010.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1010.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Cacao Row</p>
+  <h3><a href="../p/dark-chocolate-bar-72-cocoa-g-1010.html">Dark chocolate bar, 72% cocoa</a></h3>
+  <p class="size">3.5 oz bar</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.7 <span class="count">(199 ratings)</span></p>
+  <div class="label"><span class="price">$2.48</span><span class="per">70.9¢ per oz</span></div>
+  <p class="stock low">Only 4 left</p>
+  <button class="add" type="button" data-sku="G-1010" data-name="Dark chocolate bar, 72% cocoa" data-price="2.48" data-href="p/dark-chocolate-bar-72-cocoa-g-1010.html" data-taxed="0" data-stock="4">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1011" data-group="Snacks &amp; drinks" data-price="3.78" data-rating="4.2" data-sale="0" data-stock="26">
+  <a class="pic" href="../p/gluten-free-sea-salt-crackers-g-1011.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1011.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Thin &amp; True</p>
+  <h3><a href="../p/gluten-free-sea-salt-crackers-g-1011.html">Gluten-free sea salt crackers</a></h3>
+  <p class="size">5 oz box</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.2 <span class="count">(148 ratings)</span></p>
+  <div class="label"><span class="price">$3.78</span><span class="per">75.6¢ per oz</span></div>
+  <p class="stock">In stock</p>
+  <button class="add" type="button" data-sku="G-1011" data-name="Gluten-free sea salt crackers" data-price="3.78" data-href="p/gluten-free-sea-salt-crackers-g-1011.html" data-taxed="0" data-stock="26">Add to cart</button>
+</li>
+<li class="item" data-sku="G-1012" data-group="Pantry" data-price="1.98" data-rating="4.3" data-sale="0" data-stock="0">
+  <a class="pic" href="../p/chicken-noodle-soup-g-1012.html" tabindex="-1" aria-hidden="true"><img src="../assets/pic/G-1012.svg" alt="" width="200" height="160" loading="lazy"></a>
+  
+  <p class="brand">Pennywell Pantry</p>
+  <h3><a href="../p/chicken-noodle-soup-g-1012.html">Chicken noodle soup</a></h3>
+  <p class="size">18.6 oz can</p>
+  <p class="stars"><span aria-hidden="true">★</span> 4.3 <span class="count">(367 ratings)</span></p>
+  <div class="label"><span class="price">$1.98</span><span class="per">10.6¢ per oz</span></div>
+  <p class="stock out">Out of stock</p>
+  <button class="add" type="button" disabled>Out of stock</button>
+</li>
+</ul>
+<p class="none" id="none" hidden>Nothing on this shelf matches. Choose "Everything" to see the whole aisle.</p>
+</main>
+<footer>
+  <div>
+    <strong>Pennywell store</strong>
+    <p>2200 Example Avenue<br>Van Nuys, CA 91405<br>Every day, 7 AM to 10 PM</p>
+  </div>
+  <div>
+    <strong>Help</strong>
+    <p><a href="../help.html#shipping">Shipping</a><br><a href="../help.html#pickup">Store pickup</a><br><a href="../help.html#returns">Returns</a><br><a href="../help.html#prices">Prices and payment</a></p>
+  </div>
+  <div>
+    <strong>Reach us</strong>
+    <p><a href="tel:+18185550147">(818) 555-0147</a><br><a href="mailto:help@pennywell.example">help@pennywell.example</a><br>Phones are answered every day, 8 AM to 8 PM</p>
+  </div>
+  <p class="small">Pennywell is not a real business. Every product, brand, price and rating on this website is made up.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="../assets/shop.js" defer></script>
+</body>
+</html>

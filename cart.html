@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Your cart | Pennywell</title>
+<meta name="description" content="Your cart and checkout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-root="">
+<p class="testnote">A made-up shop for testing. Nothing here is for sale, no order is real and no payment is taken.</p>
+<header class="top">
+  <a class="logo" href="index.html"><span class="penny" aria-hidden="true"></span>Pennywell</a>
+  <form class="search" action="search.html" role="search">
+    <label class="visually-hidden" for="q">Search the shop</label>
+    <input id="q" name="q" type="search" placeholder="Search 96 products" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+  <nav class="links" aria-label="Shop">
+    <a href="deals.html">Deals</a>
+    <a href="help.html">Shipping and returns</a>
+    <a class="cartlink" href="cart.html" aria-current="page">Cart <span class="count" id="cart-count" aria-live="polite">0</span></a>
+  </nav>
+</header>
+<nav class="aisles" aria-label="Aisles">
+  <a href="aisle/grocery.html"><span class="num">1</span>Grocery</a>
+  <a href="aisle/electronics.html"><span class="num">2</span>Electronics</a>
+  <a href="aisle/home.html"><span class="num">3</span>Home &amp; Kitchen</a>
+  <a href="aisle/clothing.html"><span class="num">4</span>Clothing &amp; Shoes</a>
+  <a href="aisle/toys.html"><span class="num">5</span>Toys &amp; Games</a>
+  <a href="aisle/sports.html"><span class="num">6</span>Sports &amp; Outdoors</a>
+  <a href="aisle/beauty.html"><span class="num">7</span>Health &amp; Beauty</a>
+  <a href="aisle/pets.html"><span class="num">8</span>Pets</a>
+</nav>
+<main>
+<section class="lead">
+  <h1>Your cart</h1>
+</section>
+<div class="cart">
+  <div>
+    <p class="none" id="empty" hidden>Your cart is empty. <a href="index.html">Start with this week's price drops.</a></p>
+    <ul class="lines" id="lines"></ul>
+  </div>
+  <aside class="summary" id="summary" hidden>
+    <h2>Order summary</h2>
+    <dl>
+      <dt>Items</dt><dd id="sum-items">$0.00</dd>
+      <dt>Shipping</dt><dd id="sum-shipping">$0.00</dd>
+      <dt>Estimated tax</dt><dd id="sum-tax">$0.00</dd>
+      <dt class="total">Total</dt><dd class="total" id="sum-total">$0.00</dd>
+    </dl>
+    <p class="note" id="sum-note"></p>
+    <p class="note">Tax is 9.5% on everything except groceries.</p>
+  </aside>
+</div>
+<section id="checkout-section" hidden>
+  <h2>Checkout</h2>
+  <p>This is a test shop: no payment is asked for and nothing is sent.</p>
+  <form class="checkout" id="checkout" novalidate>
+    <fieldset>
+      <legend>How do you want it?</legend>
+      <label class="radio"><input type="radio" name="way" value="ship" checked> Ship it to me</label>
+      <label class="radio"><input type="radio" name="way" value="pickup"> I will pick it up at the Van Nuys store (free)</label>
+    </fieldset>
+    <label>Full name <input name="name" autocomplete="name" required></label>
+    <label>Email <input name="email" type="email" autocomplete="email" required></label>
+    <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+    <div id="address">
+      <label>Street address <input name="street" autocomplete="address-line1"></label>
+      <label>City <input name="city" autocomplete="address-level2"></label>
+      <label>State <input name="state" autocomplete="address-level1" maxlength="2" size="3" placeholder="CA"></label>
+      <label>ZIP code <input name="zip" autocomplete="postal-code" inputmode="numeric" maxlength="5" size="6"></label>
+    </div>
+    <label>Note for the order (optional) <textarea name="note" rows="3"></textarea></label>
+    <button class="add main" type="submit">Place test order</button>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+</main>
+<footer>
+  <div>
+    <strong>Pennywell store</strong>
+    <p>2200 Example Avenue<br>Van Nuys, CA 91405<br>Every day, 7 AM to 10 PM</p>
+  </div>
+  <div>
+    <strong>Help</strong>
+    <p><a href="help.html#shipping">Shipping</a><br><a href="help.html#pickup">Store pickup</a><br><a href="help.html#returns">Returns</a><br><a href="help.html#prices">Prices and payment</a></p>
+  </div>
+  <div>
+    <strong>Reach us</strong>
+    <p><a href="tel:+18185550147">(818) 555-0147</a><br><a href="mailto:help@pennywell.example">help@pennywell.example</a><br>Phones are answered every day, 8 AM to 8 PM</p>
+  </div>
+  <p class="small">Pennywell is not a real business. Every product, brand, price and rating on this website is made up.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/shop.js" defer></script>
+</body>
+</html>
