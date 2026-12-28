@@ -5,6 +5,8 @@
 
    The questions go through the typed side of Zib, as when a visitor chooses "Type". Add &zibmode=voice to have the
    voice side answer the typed questions instead (his answers are then also spoken).
+   A line that starts with @press presses the page's own button with that text, as the visitor would, and types
+   nothing: ...|@press Place test order|what is my order number
    The questions are kept for this browser tab, so the talk goes on when Zib opens another page.
    When the last answer is in, the page title starts with "ZIBTEST DONE". Use a new tab for a new talk. */
 (() => {
@@ -56,6 +58,13 @@
     while (state.next < state.lines.length) {
       const line = state.lines[state.next++];
       keep();
+      if (line.startsWith("@press ")) {
+        const text = line.slice(7).trim().toLowerCase(),
+          button = [...document.querySelectorAll("button,input[type=submit],a")].find((b) => (b.textContent || b.value || "").trim().toLowerCase() === text);
+        if (button) button.click();
+        await sleep(2500);
+        continue;
+      }
       const before = words(),
         bar = root().getElementById("bar");
       root().getElementById("msg").value = line;
